@@ -222,14 +222,6 @@
   /* Zero box, zero badge, zero shadow — black spikes sit directly on the paper */
 }
 
-.hero__caption {
-  color: var(--ink-muted);
-  border-top: 1px solid var(--rule);
-  padding-top: 0.55rem;
-  width: min(100%, 260px);
-  text-align: center;
-}
-
 /* =========================
    01 / Dark Project Plate
    ========================= */
@@ -346,51 +338,10 @@
 }
 
 /* =========================
-   02 / The Studio
-   ========================= */
-.studio {
-  padding-block: clamp(4rem, 8.5vw, 6.5rem);
-}
-
-.studio__top {
-  display: grid;
-  grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
-  gap: clamp(1.5rem, 5vw, 3.5rem);
-  align-items: start;
-}
-
-.studio__index {
-  color: var(--ink-muted);
-  padding-top: 0.55rem;
-}
-
-.studio__heading {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: clamp(1.95rem, 3.6vw, 2.75rem);
-  line-height: 1.14;
-  letter-spacing: -0.018em;
-  color: var(--ink);
-  max-width: 22ch;
-  margin-bottom: 1.5rem;
-}
-
-.studio__copy {
-  display: flex;
-  flex-direction: column;
-  gap: 1.05rem;
-  max-width: 58ch;
-  color: var(--ink-muted);
-  font-size: 1rem;
-  line-height: 1.72;
-}
-
-/* =========================
-   03 / Contact & Colophon
+   02 / Contact & Colophon
    ========================= */
 .contact {
   margin-top: auto;
-  border-top: 1px solid var(--rule-strong);
   padding-top: clamp(3.5rem, 7vw, 5.25rem);
   padding-bottom: 2.25rem;
   background-color: var(--bg-paper-alt);
@@ -499,22 +450,12 @@
     width: min(100%, 240px);
   }
 
-  .hero__caption {
-    text-align: left;
-    width: min(100%, 240px);
-  }
-
   .project__grid {
     grid-template-columns: 1fr;
   }
 
   .woodcut-plate {
     max-width: 400px;
-  }
-
-  .studio__top {
-    grid-template-columns: 1fr;
-    gap: 1rem;
   }
 
   .contact__grid {

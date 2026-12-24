@@ -1,4 +1,4 @@
-# the hedgehog eyes — web
+# The Hedgehog Eyes — web
 
 Jednoduchý single-page web (React + TypeScript + Vite) připravený pro nasazení na **GitHub Pages**.
 

@@ -8,16 +8,13 @@ export interface StudioLink {
 }
 
 export const studioConfig = {
-  studioName: 'the hedgehog eyes',
+  studioName: 'The Hedgehog Eyes',
   /**
    * When you have a real screenshot or key art, place it in `public/`
    * (e.g. `public/key-art.jpg`) and set this to `'./key-art.jpg'`.
    */
   projectImage: null as string | null,
   year: 2026,
-  /**
-   * Replace the placeholder handles/URLs below with your real links.
-   */
   links: [
     {
       label: 'Email',
@@ -26,24 +23,6 @@ export const studioConfig = {
       note: {
         en: 'Direct inquiries',
         cs: 'Přímý kontakt',
-      },
-    },
-    {
-      label: 'GitHub',
-      handle: 'github.com/thehedgehogyes',
-      href: 'https://github.com/',
-      note: {
-        en: 'Code & pages',
-        cs: 'Kód a repozitáře',
-      },
-    },
-    {
-      label: 'itch.io',
-      handle: 'thehedgehogyes.itch.io',
-      href: 'https://itch.io/',
-      note: {
-        en: 'Future builds & demos',
-        cs: 'Budoucí buildy a dema',
       },
     },
   ] satisfies StudioLink[],
@@ -59,7 +38,6 @@ export interface SiteCopy {
   metaDescription: string
   nav: {
     project: string
-    studio: string
     contact: string
   }
   hero: {
@@ -68,7 +46,6 @@ export interface SiteCopy {
     primaryCta: string
     secondaryCta: string
     logoAlt: string
-    logoCaption: string
   }
   project: {
     index: string
@@ -79,11 +56,6 @@ export interface SiteCopy {
     specs: SpecRow[]
     plateCaption: string
     imageAlt: string
-  }
-  studio: {
-    index: string
-    heading: string
-    paragraphs: string[]
   }
   contact: {
     index: string
@@ -96,12 +68,11 @@ export interface SiteCopy {
 
 export const copy: Record<Lang, SiteCopy> = {
   en: {
-    metaTitle: 'the hedgehog eyes — Independent Game Studio',
+    metaTitle: 'The Hedgehog Eyes — Independent Game Studio',
     metaDescription:
-      'the hedgehog eyes is a solo indie game studio based in Czechia, currently developing a Slavic dark fantasy game.',
+      'The Hedgehog Eyes is a solo indie game studio based in Czechia, currently developing Project grey — a Slavic dark fantasy game.',
     nav: {
       project: 'Project',
-      studio: 'Studio',
       contact: 'Contact',
     },
     hero: {
@@ -109,14 +80,13 @@ export const copy: Record<Lang, SiteCopy> = {
       lead: 'A one-person studio based in Czechia. Currently building a dark fantasy game rooted in damp woods, weathered timber, and older Slavic folklore.',
       primaryCta: 'Current project',
       secondaryCta: 'Get in touch',
-      logoAlt: 'the hedgehog eyes studio logo — black angular spikes, wide eyes, and a red nose',
-      logoCaption: 'FIG. 01 — STUDIO MARK',
+      logoAlt: 'The Hedgehog Eyes studio logo — black angular spikes, wide eyes, and a red nose',
     },
     project: {
       index: '01 / IN DEVELOPMENT',
       tag: 'PRE-PRODUCTION',
       workingLabel: 'Working title',
-      title: 'Untitled Slavic Dark Fantasy',
+      title: 'Project grey',
       paragraphs: [
         'Set away from gilded castles and spotless heroes. The world draws from the quiet dread of central European forests, forgotten boundary stones, cold iron, and the folk tales that stayed harsh before they were softened for children.',
         'Development is deliberately slow and unhurried. Right now the focus sits on core atmosphere, world rules, and getting the feel of moving through mud and dusk right before showing more.',
@@ -126,34 +96,25 @@ export const copy: Record<Lang, SiteCopy> = {
         { label: 'Genre', value: 'Dark fantasy' },
         { label: 'Setting', value: 'Slavic folklore' },
         { label: 'Team', value: 'Solo developer' },
-        { label: 'Platform', value: 'PC (planned)' },
+        { label: 'Platforms', value: 'Windows/Mac/Linux' },
       ],
       plateCaption: 'PLATE I — VISUALS IN PROGRESS',
-      imageAlt: 'Preview artwork for the upcoming Slavic dark fantasy game',
-    },
-    studio: {
-      index: '02 / THE STUDIO',
-      heading: 'Small by choice, built by one pair of hands.',
-      paragraphs: [
-        'the hedgehog eyes is a solo label run from Czechia. Without a publisher schedule or a crowded roadmap, the aim is simple: finish one cohesive, honest game that keeps its edges intact.',
-        'Keeping everything under one roof means design, code, and direction stay close to each other — slower than a team, but clearer in voice.',
-      ],
+      imageAlt: 'Preview artwork for Project grey',
     },
     contact: {
-      index: '03 / CONTACT',
-      heading: 'Write or follow along.',
-      body: 'For questions, press notes, or just to say hello, reach out directly. Future builds and devlogs will be linked below.',
-      colophonLeft: `© ${studioConfig.year} the hedgehog eyes`,
+      index: '02 / CONTACT',
+      heading: 'Get in touch.',
+      body: 'For questions, feedback, or just to say hello, write directly by email.',
+      colophonLeft: `© ${studioConfig.year} The Hedgehog Eyes`,
       colophonRight: 'Made in Czechia · Static site',
     },
   },
   cs: {
-    metaTitle: 'the hedgehog eyes — Nezávislé herní studio',
+    metaTitle: 'The Hedgehog Eyes — Nezávislé herní studio',
     metaDescription:
-      'the hedgehog eyes je solo herní studio z Česka. Momentálně pracuje na slovanské dark fantasy hře.',
+      'The Hedgehog Eyes je solo herní studio z Česka. Momentálně pracuje na Project grey — slovanské dark fantasy hře.',
     nav: {
       project: 'Projekt',
-      studio: 'Studio',
       contact: 'Kontakt',
     },
     hero: {
@@ -161,14 +122,13 @@ export const copy: Record<Lang, SiteCopy> = {
       lead: 'Solo vývojářské studio z Česka. Momentálně pracuji na dark fantasy hře postavené na vlhkých lesích, starém dřevě a syrovém slovanském folklóru.',
       primaryCta: 'Aktuální projekt',
       secondaryCta: 'Napsat zprávu',
-      logoAlt: 'Logo studia the hedgehog eyes — černé špičaté bodliny, velké oči a červený nos',
-      logoCaption: 'OBR. 01 — ZNAČKA STUDIA',
+      logoAlt: 'Logo studia The Hedgehog Eyes — černé špičaté bodliny, velké oči a červený nos',
     },
     project: {
       index: '01 / VE VÝVOJI',
       tag: 'PRE-PRODUKCE',
       workingLabel: 'Pracovní název',
-      title: 'Neoznámená slovanská dark fantasy',
+      title: 'Project grey',
       paragraphs: [
         'Daleko od pozlacených hradů a čistých hrdinů. Svět vychází z tichého neklidu středoevropských lesů, zapomenutých hraničních kamenů, chladného železa a pověstí, které ještě nebyly uhlazené pro děti.',
         'Vývoj jde záměrně pomalým tempem. Momentálně ladím hlavně atmosféru, pravidla světa a samotný pocit z pohybu šerem a blátem — víc ukážu, až to bude stát za to.',
@@ -178,24 +138,16 @@ export const copy: Record<Lang, SiteCopy> = {
         { label: 'Žánr', value: 'Dark fantasy' },
         { label: 'Prostředí', value: 'Slovanský folklór' },
         { label: 'Tým', value: 'Solo vývojář' },
-        { label: 'Platforma', value: 'PC (v plánu)' },
+        { label: 'Platformy', value: 'Windows/Mac/Linux' },
       ],
       plateCaption: 'DESKA I — VIZUÁL VE VÝVOJI',
-      imageAlt: 'Ukázka připravované slovanské dark fantasy hry',
-    },
-    studio: {
-      index: '02 / STUDIO',
-      heading: 'Malé záměrně, dělané v jednom páru rukou.',
-      paragraphs: [
-        'the hedgehog eyes je moje nezávislá značka z Česka. Bez tlaku vydavatele a bez zbytečného spěchu — cílem je dotáhnout do konce jednu soudržnou a poctivou hru, která neztratí své hrany.',
-        'Když je celý projekt pod jednou střechou, drží návrh, kód i celkový směr u sebe. Je to pomalejší než práce v týmu, ale výsledek má jasný rukopis.',
-      ],
+      imageAlt: 'Ukázka připravované hry Project grey',
     },
     contact: {
-      index: '03 / KONTAKT',
-      heading: 'Ozvi se nebo sleduj vývoj.',
-      body: 'Pro dotazy, zpětnou vazbu nebo jen pozdrav napiš přímo. Odkazy na budoucí buildy a zápisky z vývoje budou níže.',
-      colophonLeft: `© ${studioConfig.year} the hedgehog eyes`,
+      index: '02 / KONTAKT',
+      heading: 'Ozvi se.',
+      body: 'Pro dotazy, zpětnou vazbu nebo jen pozdrav napiš přímo na e-mail.',
+      colophonLeft: `© ${studioConfig.year} The Hedgehog Eyes`,
       colophonRight: 'Vytvořeno v Česku · Statický web',
     },
   },

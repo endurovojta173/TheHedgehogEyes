@@ -41,9 +41,6 @@ export function App() {
               <a href="#project" className="nav__link mono-label">
                 {t.nav.project}
               </a>
-              <a href="#studio" className="nav__link mono-label">
-                {t.nav.studio}
-              </a>
               <a href="#contact" className="nav__link mono-label">
                 {t.nav.contact}
               </a>
@@ -90,7 +87,7 @@ export function App() {
               </div>
             </div>
 
-            <figure className="hero__mark">
+            <div className="hero__mark">
               <img
                 src="./logo.png"
                 alt={t.hero.logoAlt}
@@ -98,8 +95,7 @@ export function App() {
                 width="665"
                 height="596"
               />
-              <figcaption className="hero__caption mono-label">{t.hero.logoCaption}</figcaption>
-            </figure>
+            </div>
           </div>
         </section>
 
@@ -137,24 +133,6 @@ export function App() {
                 imageAlt={t.project.imageAlt}
                 caption={t.project.plateCaption}
               />
-            </div>
-          </div>
-        </section>
-
-        <section className="studio" id="studio" aria-labelledby="studio-heading">
-          <div className="container">
-            <div className="studio__top">
-              <p className="studio__index mono-label">{t.studio.index}</p>
-              <div>
-                <h2 className="studio__heading" id="studio-heading">
-                  {t.studio.heading}
-                </h2>
-                <div className="studio__copy">
-                  {t.studio.paragraphs.map((paragraph, i) => (
-                    <p key={i}>{paragraph}</p>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </section>
