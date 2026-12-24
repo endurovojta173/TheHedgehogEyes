@@ -21,8 +21,8 @@ export const studioConfig = {
   links: [
     {
       label: 'Email',
-      handle: 'hello@thehedgehogyes.com',
-      href: 'mailto:hello@thehedgehogyes.com',
+      handle: 'vojtechbrenek173@gmail.com',
+      href: 'mailto:vojtechbrenek173@gmail.com',
       note: {
         en: 'Direct inquiries',
         cs: 'Přímý kontakt',
@@ -52,12 +52,6 @@ export const studioConfig = {
 interface SpecRow {
   label: string
   value: string
-}
-
-interface StudioNote {
-  numeral: string
-  title: string
-  body: string
 }
 
 export interface SiteCopy {
@@ -90,7 +84,6 @@ export interface SiteCopy {
     index: string
     heading: string
     paragraphs: string[]
-    notes: StudioNote[]
   }
   contact: {
     index: string
@@ -145,23 +138,6 @@ export const copy: Record<Lang, SiteCopy> = {
         'the hedgehog eyes is a solo label run from Czechia. Without a publisher schedule or a crowded roadmap, the aim is simple: finish one cohesive, honest game that keeps its edges intact.',
         'Keeping everything under one roof means design, code, and direction stay close to each other — slower than a team, but clearer in voice.',
       ],
-      notes: [
-        {
-          numeral: 'I.',
-          title: 'Solo craft',
-          body: 'One developer handling the work piece by piece, keeping scope small enough to actually finish.',
-        },
-        {
-          numeral: 'II.',
-          title: 'Local roots',
-          body: 'Drawing from landscapes, language, and old superstition close to home rather than recycled tropes.',
-        },
-        {
-          numeral: 'III.',
-          title: 'Quiet progress',
-          body: 'No loud announcements or empty hype. Updates will appear here when there is real work worth showing.',
-        },
-      ],
     },
     contact: {
       index: '03 / CONTACT',
@@ -213,23 +189,6 @@ export const copy: Record<Lang, SiteCopy> = {
       paragraphs: [
         'the hedgehog eyes je moje nezávislá značka z Česka. Bez tlaku vydavatele a bez zbytečného spěchu — cílem je dotáhnout do konce jednu soudržnou a poctivou hru, která neztratí své hrany.',
         'Když je celý projekt pod jednou střechou, drží návrh, kód i celkový směr u sebe. Je to pomalejší než práce v týmu, ale výsledek má jasný rukopis.',
-      ],
-      notes: [
-        {
-          numeral: 'I.',
-          title: 'Solo práce',
-          body: 'Všechno vzniká krok za krokem v jednom člověku, s rozsahem, který se dá skutečně dokončit.',
-        },
-        {
-          numeral: 'II.',
-          title: 'Domácí kořeny',
-          body: 'Inspirace v krajině, jazyce a starých pověrách z okolí místo okoukaných šablon.',
-        },
-        {
-          numeral: 'III.',
-          title: 'Klidný vývoj',
-          body: 'Žádné prázdné sliby ani předčasný povyk. Novinky tu přibudou ve chvíli, kdy bude co ukázat.',
-        },
       ],
     },
     contact: {

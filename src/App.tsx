@@ -156,16 +156,6 @@ export function App() {
                 </div>
               </div>
             </div>
-
-            <ul className="notes">
-              {t.studio.notes.map((note) => (
-                <li key={note.numeral}>
-                  <span className="note__numeral">{note.numeral}</span>
-                  <h3 className="note__title">{note.title}</h3>
-                  <p className="note__body">{note.body}</p>
-                </li>
-              ))}
-            </ul>
           </div>
         </section>
       </main>
