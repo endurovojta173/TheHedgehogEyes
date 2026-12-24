@@ -1,7 +1,6 @@
 interface WoodcutPlateProps {
   imageSrc: string | null
   imageAlt: string
-  caption: string
 }
 
 /**
@@ -10,9 +9,9 @@ interface WoodcutPlateProps {
  * otherwise shows a restrained linocut-inspired SVG echoing the spiky geometry
  * of the studio logo and subtle Slavic diamond border marks.
  */
-export function WoodcutPlate({ imageSrc, imageAlt, caption }: WoodcutPlateProps) {
+export function WoodcutPlate({ imageSrc, imageAlt }: WoodcutPlateProps) {
   return (
-    <figure className="woodcut-plate">
+    <div className="woodcut-plate">
       <div className="woodcut-plate__frame">
         {imageSrc ? (
           <img src={imageSrc} alt={imageAlt} className="woodcut-plate__img" />
@@ -101,12 +100,6 @@ export function WoodcutPlate({ imageSrc, imageAlt, caption }: WoodcutPlateProps)
           </svg>
         )}
       </div>
-      <figcaption className="woodcut-plate__caption mono-label">
-        <span>{caption}</span>
-        <span className="woodcut-plate__mark" aria-hidden="true">
-          +
-        </span>
-      </figcaption>
-    </figure>
+    </div>
   )
 }

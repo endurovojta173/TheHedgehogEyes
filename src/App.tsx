@@ -38,10 +38,10 @@ export function App() {
 
           <div className="masthead__right">
             <nav className="nav" aria-label="Primary navigation">
-              <a href="#project" className="nav__link mono-label">
+              <a href="#project" className="nav__link">
                 {t.nav.project}
               </a>
-              <a href="#contact" className="nav__link mono-label">
+              <a href="#contact" className="nav__link">
                 {t.nav.contact}
               </a>
             </nav>
@@ -49,7 +49,7 @@ export function App() {
             <button
               type="button"
               onClick={toggleLang}
-              className="lang-toggle mono-label"
+              className="lang-toggle"
               aria-label={lang === 'en' ? 'Switch language to Czech' : 'Přepnout jazyk do angličtiny'}
             >
               <span className={lang === 'en' ? 'lang-toggle__opt lang-toggle__opt--active' : 'lang-toggle__opt'}>
@@ -70,21 +70,12 @@ export function App() {
         <section className="hero">
           <div className="container hero__grid">
             <div>
-              <p className="hero__eyebrow mono-label">
-                <span className="hero__dot" aria-hidden="true" />
-                {t.hero.eyebrow}
-              </p>
               <h1 className="hero__title">{studioConfig.studioName}</h1>
               <p className="hero__lead">{t.hero.lead}</p>
-              <div className="hero__actions">
-                <a href="#project" className="btn-primary">
-                  {t.hero.primaryCta}
-                  <span aria-hidden="true">↓</span>
-                </a>
-                <a href="#contact" className="link-quiet">
-                  {t.hero.secondaryCta}
-                </a>
-              </div>
+              <a href="#project" className="btn-primary">
+                {t.hero.primaryCta}
+                <span aria-hidden="true">↓</span>
+              </a>
             </div>
 
             <div className="hero__mark">
@@ -100,80 +91,41 @@ export function App() {
         </section>
 
         <section className="project" id="project" aria-labelledby="project-title">
-          <div className="container">
-            <div className="project__index-bar mono-label">
-              <span>{t.project.index}</span>
-              <span className="project__tag">{t.project.tag}</span>
-            </div>
-
-            <div className="project__grid">
-              <div>
-                <p className="project__working-label mono-label">{t.project.workingLabel}</p>
-                <h2 className="project__title" id="project-title">
-                  {t.project.title}
-                </h2>
-                <div className="project__copy">
-                  {t.project.paragraphs.map((paragraph, i) => (
-                    <p key={i}>{paragraph}</p>
-                  ))}
-                </div>
-
-                <dl className="ledger">
-                  {t.project.specs.map((row) => (
-                    <div className="ledger__row" key={row.label}>
-                      <dt className="ledger__label mono-label">{row.label}</dt>
-                      <dd className="ledger__value">{row.value}</dd>
-                    </div>
-                  ))}
-                </dl>
+          <div className="container project__grid">
+            <div>
+              <h2 className="project__title" id="project-title">
+                {t.project.title}
+              </h2>
+              <div className="project__copy">
+                {t.project.paragraphs.map((paragraph, i) => (
+                  <p key={i}>{paragraph}</p>
+                ))}
               </div>
 
-              <WoodcutPlate
-                imageSrc={studioConfig.projectImage}
-                imageAlt={t.project.imageAlt}
-                caption={t.project.plateCaption}
-              />
+              <dl className="ledger">
+                {t.project.specs.map((row) => (
+                  <div className="ledger__row" key={row.label}>
+                    <dt className="ledger__label">{row.label}</dt>
+                    <dd className="ledger__value">{row.value}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
+
+            <WoodcutPlate imageSrc={studioConfig.projectImage} imageAlt={t.project.imageAlt} />
           </div>
         </section>
       </main>
 
       <footer className="contact" id="contact">
-        <div className="container">
-          <div className="contact__grid">
-            <div>
-              <p className="contact__index mono-label">{t.contact.index}</p>
-              <h2 className="contact__heading">{t.contact.heading}</h2>
-              <p className="contact__body">{t.contact.body}</p>
-            </div>
-
-            <ul className="links-list">
-              {studioConfig.links.map((item) => {
-                const isExternal = item.href.startsWith('http')
-                return (
-                  <li className="links-list__row" key={item.label}>
-                    <a
-                      href={item.href}
-                      className="links-list__link"
-                      target={isExternal ? '_blank' : undefined}
-                      rel={isExternal ? 'noopener noreferrer' : undefined}
-                    >
-                      <span className="links-list__label mono-label">{item.label}</span>
-                      <span className="links-list__handle">{item.handle}</span>
-                      <span className="links-list__arrow" aria-hidden="true">
-                        ↗
-                      </span>
-                    </a>
-                  </li>
-                )
-              })}
-            </ul>
+        <div className="container contact__row">
+          <div className="contact__main">
+            <h2 className="contact__heading">{t.contact.heading}</h2>
+            <a href={`mailto:${studioConfig.email}`} className="contact__email">
+              {studioConfig.email}
+            </a>
           </div>
-
-          <div className="colophon mono-label">
-            <span>{t.contact.colophonLeft}</span>
-            <span>{t.contact.colophonRight}</span>
-          </div>
+          <span className="colophon">{t.contact.colophon}</span>
         </div>
       </footer>
     </div>
