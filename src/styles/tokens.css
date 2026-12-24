@@ -1,0 +1,32 @@
+:root {
+  /* Warm unbleached rag paper — directly anchored to the logo's bone face & black spikes */
+  --bg-paper: #f4efe2;
+  --bg-paper-alt: #eae2d0;
+
+  /* Primary woodblock ink */
+  --ink: #12110f;
+  --ink-muted: #555046;
+  --rule: rgba(18, 17, 15, 0.16);
+  --rule-strong: #12110f;
+
+  /* Dark woodblock plate for the Slavic dark fantasy project showcase */
+  --plate-bg: #141311;
+  --plate-ink: #ebe3d0;
+  --plate-muted: #a49c8c;
+  --plate-rule: rgba(235, 227, 208, 0.17);
+
+  /* Colors sampled from the hedgehog logo */
+  --accent-moss: #6d8900;
+  --accent-moss-plate: #9dc210;
+  --accent-vermilion: #c92620;
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1080px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --radius: 2px;
+}
