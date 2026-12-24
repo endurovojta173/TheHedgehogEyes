@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { copy, studioConfig, type Lang } from './content'
-import { WoodcutPlate } from './components/WoodcutPlate'
 import './App.css'
 
 function detectInitialLang(): Lang {
@@ -91,11 +90,12 @@ export function App() {
         </section>
 
         <section className="project" id="project" aria-labelledby="project-title">
-          <div className="container project__grid">
-            <div>
-              <h2 className="project__title" id="project-title">
-                {t.project.title}
-              </h2>
+          <div className="container">
+            <h2 className="project__title" id="project-title">
+              {t.project.title}
+            </h2>
+
+            <div className="project__grid">
               <div className="project__copy">
                 {t.project.paragraphs.map((paragraph, i) => (
                   <p key={i}>{paragraph}</p>
@@ -111,8 +111,6 @@ export function App() {
                 ))}
               </dl>
             </div>
-
-            <WoodcutPlate imageSrc={studioConfig.projectImage} imageAlt={t.project.imageAlt} />
           </div>
         </section>
       </main>

@@ -2,11 +2,6 @@ export type Lang = 'en' | 'cs'
 
 export const studioConfig = {
   studioName: 'The Hedgehog Eyes',
-  /**
-   * When you have a real screenshot or key art, place it in `public/`
-   * (e.g. `public/key-art.jpg`) and set this to `'./key-art.jpg'`.
-   */
-  projectImage: null as string | null,
   email: 'vojtechbrenek173@gmail.com',
   instagramHandle: '@the_hedgehogeyes',
   instagramUrl: 'https://www.instagram.com/the_hedgehogeyes/',
@@ -34,7 +29,6 @@ export interface SiteCopy {
     title: string
     paragraphs: string[]
     specs: SpecRow[]
-    imageAlt: string
   }
   contact: {
     heading: string
@@ -49,7 +43,7 @@ export const copy: Record<Lang, SiteCopy> = {
   en: {
     metaTitle: 'The Hedgehog Eyes',
     metaDescription:
-      'The Hedgehog Eyes is a solo indie game studio based in Czechia, currently developing Project grey — a Slavic dark fantasy game.',
+      'The Hedgehog Eyes is a solo indie game studio based in Czechia, currently developing Project grey — a Slavic dark fantasy game built in Godot.',
     nav: {
       project: 'Project',
       contact: 'Contact',
@@ -62,17 +56,19 @@ export const copy: Record<Lang, SiteCopy> = {
     project: {
       title: 'Project grey',
       paragraphs: [
-        'Set away from gilded castles and spotless heroes. The world draws from the quiet dread of central European forests, forgotten boundary stones, cold iron, and the folk tales that stayed harsh before they were softened for children.',
-        'Development is deliberately slow and unhurried. Right now the focus sits on core atmosphere, world rules, and getting the feel of moving through mud and dusk right before showing more.',
+        'Set away from gilded castles and spotless heroes. The world draws from damp central European forests, forgotten boundary stones, cold iron, and older Slavic folklore.',
+        'I am developing the game in Godot and taking strong inspiration from the style of Gothic and Divinity — a harsher, grounded world with room for player freedom.',
+        'At the moment the game is 2.5D, though it is still early and that may yet be reworked as development moves forward.',
       ],
       specs: [
         { label: 'Status', value: 'Early development' },
+        { label: 'Engine', value: 'Godot' },
+        { label: 'View', value: '2.5D (for now)' },
         { label: 'Genre', value: 'Dark fantasy' },
         { label: 'Setting', value: 'Slavic folklore' },
         { label: 'Team', value: 'Solo developer' },
         { label: 'Platforms', value: 'Windows/Mac/Linux' },
       ],
-      imageAlt: 'Preview artwork for Project grey',
     },
     contact: {
       heading: 'Contact',
@@ -85,7 +81,7 @@ export const copy: Record<Lang, SiteCopy> = {
   cs: {
     metaTitle: 'The Hedgehog Eyes',
     metaDescription:
-      'The Hedgehog Eyes je solo herní studio z Česka. Momentálně pracuje na Project grey — slovanské dark fantasy hře.',
+      'The Hedgehog Eyes je solo herní studio z Česka. Momentálně pracuje na Project grey — slovanské dark fantasy hře v Godotu.',
     nav: {
       project: 'Projekt',
       contact: 'Kontakt',
@@ -98,17 +94,19 @@ export const copy: Record<Lang, SiteCopy> = {
     project: {
       title: 'Project grey',
       paragraphs: [
-        'Daleko od pozlacených hradů a čistých hrdinů. Svět vychází z tichého neklidu středoevropských lesů, zapomenutých hraničních kamenů, chladného železa a pověstí, které ještě nebyly uhlazené pro děti.',
-        'Vývoj jde záměrně pomalým tempem. Momentálně ladím hlavně atmosféru, pravidla světa a samotný pocit z pohybu šerem a blátem — víc ukážu, až to bude stát za to.',
+        'Daleko od pozlacených hradů a čistých hrdinů. Svět vychází z tichého neklidu středoevropských lesů, zapomenutých hraničních kamenů, chladného železa a syrového slovanského folklóru.',
+        'Hru vyvíjím v Godotu a hodně se chci inspirovat stylem sérií Gothic a Divinity — drsnějším, uvěřitelným světem a svobodou pro hráče.',
+        'Momentálně je hra 2.5D, ale vývoj je na začátku a možná se bude ještě předělávat.',
       ],
       specs: [
         { label: 'Stav', value: 'Raný vývoj' },
+        { label: 'Engine', value: 'Godot' },
+        { label: 'Zpracování', value: '2.5D (zatím)' },
         { label: 'Žánr', value: 'Dark fantasy' },
         { label: 'Prostředí', value: 'Slovanský folklór' },
         { label: 'Tým', value: 'Solo vývojář' },
         { label: 'Platformy', value: 'Windows/Mac/Linux' },
       ],
-      imageAlt: 'Ukázka připravované hry Project grey',
     },
     contact: {
       heading: 'Kontakt',

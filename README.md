@@ -17,15 +17,11 @@ npm run build
 npm run preview
 ```
 
-## Úprava textů, odkazů a artworku
+## Úprava textů a kontaktů
 
-Všechny texty (česky i anglicky), odkazy a nastavení najdeš v jednom souboru: **[`src/content.ts`](src/content.ts)**.
+Všechny texty (česky i anglicky), kontakty a nastavení najdeš v jednom souboru: **[`src/content.ts`](src/content.ts)**.
 
-- **Kontaktní odkazy**: V `studioConfig.links` nahraď zástupné adresy (Email, GitHub, itch.io) za svoje skutečné.
-- **Obrázek / screenshot hry**: Až budeš mít vlastní key art nebo screenshot, nahraj ho do `public/` (např. `public/key-art.jpg`) a v `src/content.ts` změň:
-  ```ts
-  projectImage: './key-art.jpg',
-  ```
+- **Kontakty**: V `studioConfig` můžeš upravit `email`, `instagramHandle` a `instagramUrl`.
 - **Logo**: Oříznuté průhledné logo je v `public/logo.png` a favicon v `public/favicon.png`.
 
 ## Nasazení na GitHub Pages
