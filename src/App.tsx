@@ -119,12 +119,30 @@ export function App() {
 
       <footer className="contact" id="contact">
         <div className="container contact__row">
-          <div className="contact__main">
-            <h2 className="contact__heading">{t.contact.heading}</h2>
-            <a href={`mailto:${studioConfig.email}`} className="contact__email">
-              {studioConfig.email}
-            </a>
+          <h2 className="sr-only">{t.contact.heading}</h2>
+
+          <div className="contact__groups">
+            <div className="contact__group">
+              <span className="contact__label">{t.contact.emailLabel}</span>
+              <a href={`mailto:${studioConfig.email}`} className="contact__link">
+                {studioConfig.email}
+              </a>
+            </div>
+
+            <div className="contact__group">
+              <span className="contact__label">{t.contact.instagramLabel}</span>
+              <a
+                href={studioConfig.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="contact__link"
+              >
+                {studioConfig.instagramHandle}
+              </a>
+              <p className="contact__note">{t.contact.instagramNote}</p>
+            </div>
           </div>
+
           <span className="colophon">{t.contact.colophon}</span>
         </div>
       </footer>

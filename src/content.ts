@@ -8,6 +8,8 @@ export const studioConfig = {
    */
   projectImage: null as string | null,
   email: 'vojtechbrenek173@gmail.com',
+  instagramHandle: '@the_hedgehogeyes',
+  instagramUrl: 'https://www.instagram.com/the_hedgehogeyes/',
   year: 2026,
 }
 
@@ -36,6 +38,9 @@ export interface SiteCopy {
   }
   contact: {
     heading: string
+    emailLabel: string
+    instagramLabel: string
+    instagramNote: string
     colophon: string
   }
 }
@@ -71,6 +76,9 @@ export const copy: Record<Lang, SiteCopy> = {
     },
     contact: {
       heading: 'Contact',
+      emailLabel: 'Email',
+      instagramLabel: 'Instagram',
+      instagramNote: "I'll regularly share updates about my projects there.",
       colophon: `© ${studioConfig.year} The Hedgehog Eyes`,
     },
   },
@@ -104,6 +112,9 @@ export const copy: Record<Lang, SiteCopy> = {
     },
     contact: {
       heading: 'Kontakt',
+      emailLabel: 'Email',
+      instagramLabel: 'Instagram',
+      instagramNote: 'Pravidelně tam budu informovat o svých projektech.',
       colophon: `© ${studioConfig.year} The Hedgehog Eyes`,
     },
   },
